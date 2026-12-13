@@ -21,7 +21,7 @@ const LOOKBACK_HOURS = 24;
 // GET /api/cron
 // Processes all unprocessed inbound messages: contact lookup, task creation, follow-ups.
 // The webhook only saves messages — this cron does all the smart work.
-// Runs every 5 minutes via vercel.json.
+// Runs every 5 minutes via cron-job.org (Hobby plan only allows daily Vercel crons).
 export async function GET(request) {
   const authHeader = request.headers.get('authorization');
   if (
